@@ -1,0 +1,119 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding-bottom: 1000px;
+    background-color: rgba(0, 0, 0, 0.783);
+}
+
+header{
+   background-color: black;
+   color:white;
+   padding:20px 0;
+   text-align: center;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+    list-style: none;
+}
+
+nav a{
+    text-decoration: none;
+    text-transform: uppercase;
+    text-shadow: -0.5px 2px 2px grey;
+    color: white;
+}
+
+nav a:hover{
+    color: #cccccc;
+    text-shadow: 0.5px 0.5px 2px rgb(85, 227, 38);
+    transition: color 0.5s ease;
+}
+
+section{
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.intro{
+    padding-top: 10px;
+    text-align: center;
+    background-color: #e9e6e6;
+}
+
+.intro img{
+    width: 250px;
+    border: solid 2px black;
+    border-radius: 50%;
+    transition: 0.5s;
+}
+
+.intro img:hover{
+    transform: scale(1.017,1.016);
+    transition: 0.7s;
+    box-shadow:7px 7px 50px #232c34e8;
+}
+
+.intro h2{
+    color: black;
+
+}
+
+.intro p{
+    color: rgb(22, 147, 141);
+
+}
+
+.Skills{
+    padding-top: 0;
+    margin-top: 20px;
+    border: solid 2px black;
+    text-align: center;
+    
+}
+
+.Skills h2{
+    
+}
+
+
+.Skills-grid{
+    width: auto;
+    height: 250px;
+    border: solid 2px rgb(255, 255, 255);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: space-between;
+}
+
+.Frontend-div,
+.Backend-div,
+.Database-div{
+    margin: 1px;
+    border: 2px groove rgb(5, 238, 168);
+    transition: 0.7s;
+    background-image: linear-gradient(to top right,#008cff,#e100ff);
+    transition-timing-function: ease-in-out;
+}
+
+.Frontend-div:hover,
+.Backend-div:hover,
+.Database-div:hover{
+    transform: scale(1.03,1.02);
+    transition:0.7s;
+    box-shadow: 7px 14px 60px #e100ff;
+}
+
+footer{
+    justify-items:center ;
+    color: white;
+    background-color: black;
+}
